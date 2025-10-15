@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+PyYAML
+spacy
+language-tool-python
+python-docx
+PyPDF2
+pdfplumber
+streamlit
+pytest

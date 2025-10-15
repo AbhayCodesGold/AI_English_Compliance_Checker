@@ -1,0 +1,14 @@
+nlp_models:
+ 
+  spacy:
+    model: "en_core_web_sm"
+    download_if_missing: true
+
+  language_tool:
+    language: "en-US"
+    #server_mode: true
+
+# TODO:
+# - Add additional spaCy pipelines if needed (ner, pos, dependency)
+# - Consider adding local transformer models for advanced checks in future
+# - Monitor performance on large documents and optimize pipelines

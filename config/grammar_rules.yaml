@@ -1,0 +1,25 @@
+rules :
+  - id: GR01
+    description: "Avoid passive voice in sentences."
+    pattern: "\\b(is|was|were|been|being|be)\\b\\s+\\b\\w+ed\\b"
+    suggestion: "Use active voice."
+
+  - id: GR02
+    description: "Avoid long sentences (more than 20 words)."
+    pattern: ".{100,}"
+    suggestion: "Try splitting into shorter sentences."
+
+  - id: GR03
+    description: "Avoid double negatives."
+    pattern: "\\b(not\\s+\\w+\\s+not)\\b"
+    suggestion: "Rephrase to avoid double negatives."
+
+  - id: GR04
+    description: "Avoid redundant adverbs like 'really', 'very', or 'basically'."
+    pattern: "\\b(really|very|basically|actually)\\b"
+    suggestion: "Use stronger words or omit unnecessary adverbs."
+
+# TODO:
+# - Add more rules for clarity, readability, tone detection
+# - Add severity levels (high, medium, low)
+# - Consider loading rules dynamically from a database for scalability

@@ -1,0 +1,25 @@
+#This is general app configuration file
+app:
+  name: "AIEnglishCompliance checker"
+  version: "1.0.0"
+  host : 0.0.0.0
+  port : 8000
+  debug : true
+  enable_logging : true
+
+paths:
+  input_dir : "data/upload"
+  output_dir : "data/output"
+  log_dir : "logs"
+  processed_dir : "data/processed"
+  report_dir : "data/reports"
+
+features:
+  enable_rewrite : true
+  enable_download : true
+  enable_ui : true
+
+#TODO:
+# - backup_dir for uploaded files
+# - temp_dir for streaming large files
+# - flag for enabling async processing in the future

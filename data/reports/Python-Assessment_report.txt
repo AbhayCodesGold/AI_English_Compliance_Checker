@@ -1,0 +1,197 @@
+Compliance Report for: Python-Assessment.pdf
+==================================================
+Total Sentences: 11
+Total Grammar Issues Found: 32
+
+Issue #1
+Rule: UPPERCASE_SENTENCE_START
+Message: This sentence does not start with an uppercase letter.
+Sentence: ...ecks   compliance   against   English   guidelines.   The   system   should   consist   of...
+Suggestions: Guidelines
+----------------------------------------
+Issue #2
+Rule: MORFOLOGIK_RULE_EN_US
+Message: Possible spelling mistake found.
+Sentence: ...   Python   web   framework   (Flask,   FastAPI,   Django,   etc.)   to   accept   PDF ...
+Suggestions: Fast API
+----------------------------------------
+Issue #3
+Rule: UPPERCASE_SENTENCE_START
+Message: This sentence does not start with an uppercase letter.
+Sentence: ...  accept   PDF   or   Word   document   uploads.   -   Ensure   secure   file   upload ...
+Suggestions: Uploads
+----------------------------------------
+Issue #4
+Rule: UPPERCASE_SENTENCE_START
+Message: This sentence does not start with an uppercase letter.
+Sentence: ...cure   file   upload   handling   and   validation.   -   Process   the   uploaded   docum...
+Suggestions: Validation
+----------------------------------------
+Issue #5
+Rule: UPPERCASE_SENTENCE_START
+Message: This sentence does not start with an uppercase letter.
+Sentence: ...  uploaded   document   for   further   analysis.     ###   AI   Agent   Implementation:...
+Suggestions: Analysis
+----------------------------------------
+Issue #6
+Rule: UPPERCASE_SENTENCE_START
+Message: This sentence does not start with an uppercase letter.
+Sentence: ...mplies   with   the   given   English   guidelines.   -   The   agent   should   parse   t...
+Suggestions: Guidelines
+----------------------------------------
+Issue #7
+Rule: UPPERCASE_SENTENCE_START
+Message: This sentence does not start with an uppercase letter.
+Sentence: ...ity,   and   adherence   to   writing   rules.   -   The   agent   should   return   ...
+Suggestions: Rules
+----------------------------------------
+Issue #8
+Rule: UPPERCASE_SENTENCE_START
+Message: This sentence does not start with an uppercase letter.
+Sentence: ...g   compliance   or   violations   of   guidelines.     ###   User   Interaction   &   Com...
+Suggestions: Guidelines
+----------------------------------------
+Issue #9
+Rule: UPPERCASE_SENTENCE_START
+Message: This sentence does not start with an uppercase letter.
+Sentence: ...  the   document   to   comply   with   guidelines.   -   The   modified   document   shou...
+Suggestions: Guidelines
+----------------------------------------
+Issue #10
+Rule: UPPERCASE_SENTENCE_START
+Message: This sentence does not start with an uppercase letter.
+Sentence: ...ument   should   be   available   for   download.     ###   Testing   &   Validation:   ...
+Suggestions: Download
+----------------------------------------
+Issue #11
+Rule: UPPERCASE_SENTENCE_START
+Message: This sentence does not start with an uppercase letter.
+Sentence: ...ration   tests   to   ensure   system   functionality.   -   Validate   the   AI   agent’s   ...
+Suggestions: Functionality
+----------------------------------------
+Issue #12
+Rule: UPPERCASE_SENTENCE_START
+Message: This sentence does not start with an uppercase letter.
+Sentence: ...  testing   with   various   document   samples.   -   Ensure   API   endpoints   funct...
+Suggestions: Samples
+----------------------------------------
+Issue #13
+Rule: UPPERCASE_SENTENCE_START
+Message: This sentence does not start with an uppercase letter.
+Sentence: ...  correctly   with   different   file   formats.     ##   3.   Technical   Consideratio...
+Suggestions: Formats
+----------------------------------------
+Issue #14
+Rule: MORFOLOGIK_RULE_EN_US
+Message: Possible spelling mistake found.
+Sentence: ...   Python   framework   like   Flask,   FastAPI,   or   Django.   -   Ensure   efficien...
+Suggestions: Fast API
+----------------------------------------
+Issue #15
+Rule: UPPERCASE_SENTENCE_START
+Message: This sentence does not start with an uppercase letter.
+Sentence: ...  and   secure   handling   of   file   uploads.   -   Implement   necessary   validati...
+Suggestions: Uploads
+----------------------------------------
+Issue #16
+Rule: UPPERCASE_SENTENCE_START
+Message: This sentence does not start with an uppercase letter.
+Sentence: ... necessary   validation   and   error   handling.     ###   AI   Model   Implementation:...
+Suggestions: Handling
+----------------------------------------
+Issue #17
+Rule: MORFOLOGIK_RULE_EN_US
+Message: Possible spelling mistake found.
+Sentence: ...   models   such   as   OpenAI   GPT,   spaCy,   or   LanguageTool   for   guideline ...
+Suggestions: Space, Spicy, Stacy, SPAC, Spacey, Spay, SPACs
+----------------------------------------
+Issue #18
+Rule: UPPERCASE_SENTENCE_START
+Message: This sentence does not start with an uppercase letter.
+Sentence: ...  or   LanguageTool   for   guideline   checking.   -   Process   text   from   PDF   an...
+Suggestions: Checking
+----------------------------------------
+Issue #19
+Rule: UPPERCASE_SENTENCE_START
+Message: This sentence does not start with an uppercase letter.
+Sentence: ...  from   PDF   and   Word   documents   efficiently.   -   Generate   meaningful   complian...
+Suggestions: Efficiently
+----------------------------------------
+Issue #20
+Rule: UPPERCASE_SENTENCE_START
+Message: This sentence does not start with an uppercase letter.
+Sentence: ...nce   reports   based   on   detected   errors.       ###   Performance   Optimization...
+Suggestions: Errors
+----------------------------------------
+Issue #21
+Rule: UPPERCASE_SENTENCE_START
+Message: This sentence does not start with an uppercase letter.
+Sentence: ... and   NLP   processing   for   large   documents.   -   Ensure   API   response   times ...
+Suggestions: Documents
+----------------------------------------
+Issue #22
+Rule: UPPERCASE_SENTENCE_START
+Message: This sentence does not start with an uppercase letter.
+Sentence: ...ure   API   response   times   remain   minimal.     ##   4.   Deliverables     -   A  ...
+Suggestions: Minimal
+----------------------------------------
+Issue #23
+Rule: UPPERCASE_SENTENCE_START
+Message: This sentence does not start with an uppercase letter.
+Sentence: ... that   accepts   PDF/Word   document   uploads.   -   An   AI   agent   capable   of  ...
+Suggestions: Uploads
+----------------------------------------
+Issue #24
+Rule: UPPERCASE_SENTENCE_START
+Message: This sentence does not start with an uppercase letter.
+Sentence: ... capable   of   assessing   guideline   compliance.   -   Test   reports   with   validati...
+Suggestions: Compliance
+----------------------------------------
+Issue #25
+Rule: UPPERCASE_SENTENCE_START
+Message: This sentence does not start with an uppercase letter.
+Sentence: ...   Test   reports   with   validation   results.     ##   5.   Timeline     Candidates ...
+Suggestions: Results
+----------------------------------------
+Issue #26
+Rule: UPPERCASE_SENTENCE_START
+Message: This sentence does not start with an uppercase letter.
+Sentence: ...te   this   assessment   within   **3   days**.   Submit   the   project   via   a  ...
+Suggestions: Days
+----------------------------------------
+Issue #27
+Rule: UPPERCASE_SENTENCE_START
+Message: This sentence does not start with an uppercase letter.
+Sentence: ...perfectly   detect   all   compliance   issues.   Mitigation   includes   using   well...
+Suggestions: Issues
+----------------------------------------
+Issue #28
+Rule: UPPERCASE_SENTENCE_START
+Message: This sentence does not start with an uppercase letter.
+Sentence: ... NLP   models   and   refining   rule   sets.   -   **Performance   Issues:**   Proc...
+Suggestions: Sets
+----------------------------------------
+Issue #29
+Rule: UPPERCASE_SENTENCE_START
+Message: This sentence does not start with an uppercase letter.
+Sentence: ...   large   files   may   cause   slow   responses.   Efficient   algorithms   and   cachi...
+Suggestions: Responses
+----------------------------------------
+Issue #30
+Rule: UPPERCASE_SENTENCE_START
+Message: This sentence does not start with an uppercase letter.
+Sentence: ...   strategies   can   help   optimize   performance.     ##   7.   Conclusion     This   as...
+Suggestions: Performance
+----------------------------------------
+Issue #31
+Rule: UPPERCASE_SENTENCE_START
+Message: This sentence does not start with an uppercase letter.
+Sentence: ...nalysis,   and   interactive   system   design.   A   well-executed   solution   shoul...
+Suggestions: Design
+----------------------------------------
+Issue #32
+Rule: UPPERCASE_SENTENCE_START
+Message: This sentence does not start with an uppercase letter.
+Sentence: ...   ability   to   develop   AI-driven   applications.
+Suggestions: Applications
+----------------------------------------

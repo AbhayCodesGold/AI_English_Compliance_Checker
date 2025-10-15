@@ -1,0 +1,215 @@
+Compliance Report for: Abhay_Chauhan_Resume.pdf
+==================================================
+Total Sentences: 30
+Total Grammar Issues Found: 35
+
+Issue #1
+Rule: MORFOLOGIK_RULE_EN_US
+Message: Possible spelling mistake found.
+Sentence: ...rmers Hugging Face  • Vector Databases: FAISS Pinecone  • LLM Integration: Hugging Fa...
+Suggestions: FAILS, FAIRS, FA ISS, FAI SS
+----------------------------------------
+Issue #2
+Rule: MORFOLOGIK_RULE_EN_US
+Message: Possible spelling mistake found.
+Sentence: ...Hugging Face  • Vector Databases: FAISS Pinecone  • LLM Integration: Hugging Face Transf...
+Suggestions: Pine cone
+----------------------------------------
+Issue #3
+Rule: MORFOLOGIK_RULE_EN_US
+Message: Possible spelling mistake found.
+Sentence: ... Integration: Hugging Face Transformers LangChain  • Evaluation Metrics: Top-K Accuracy H...
+Suggestions: Lang Chain
+----------------------------------------
+Issue #4
+Rule: MORFOLOGIK_RULE_EN_US
+Message: Possible spelling mistake found.
+Sentence: ...Engineering & Context Injection Cloud & MLOps:  • Azure ML AWS SageMaker Azure Data F...
+Suggestions: Flops, MFLOPS, Mops, Slops, Lops, Plops, Clops, Glops, ML Ops
+----------------------------------------
+Issue #5
+Rule: MORFOLOGIK_RULE_EN_US
+Message: Possible spelling mistake found.
+Sentence: ...Ops)  • Workflow Orchestration: Airflow Kubeflow  • Monitoring: Prometheus Grafana Cloud...
+Suggestions: Below, Outflow, Bellow, Mudflow, Reflow, Furbelow, Webflow
+----------------------------------------
+Issue #6
+Rule: MORFOLOGIK_RULE_EN_US
+Message: Possible spelling mistake found.
+Sentence: ...ment:  • Model Deployment as REST APIs (FastAPI)  • Automated Retraining & Drift Detect...
+Suggestions: Fast API
+----------------------------------------
+Issue #7
+Rule: MORFOLOGIK_RULE_EN_US
+Message: Possible spelling mistake found.
+Sentence: ...ent processing (Tesseract), embeddings (FAISS/Pinecone), and LLM integration. Profici...
+Suggestions: FAILS, FAIRS, FA ISS, FAI SS
+----------------------------------------
+Issue #8
+Rule: MORFOLOGIK_RULE_EN_US
+Message: Possible spelling mistake found.
+Sentence: ...ocessing (Tesseract), embeddings (FAISS/Pinecone), and LLM integration. Proficient in cl...
+Suggestions: Pine cone
+----------------------------------------
+Issue #9
+Rule: MORFOLOGIK_RULE_EN_US
+Message: Possible spelling mistake found.
+Sentence: ..., containerization (Docker), CI/CD, and MLOps workflows. Passionate about delivering ...
+Suggestions: Flops, MFLOPS, Mops, Slops, Lops, Plops, Clops, Glops, ML Ops
+----------------------------------------
+Issue #10
+Rule: DASH_RULE
+Message: If you want to indicate numerical ranges or time ranges, consider using an en dash.
+Sentence: ...dy AI solutions. 2015 EDUCATION May 2019 - Jun 2025 WORK EXPERIENCE Abhay Chauhan D...
+Suggestions: –
+----------------------------------------
+Issue #11
+Rule: MORFOLOGIK_RULE_EN_US
+Message: Possible spelling mistake found.
+Sentence: ...ION May 2019 - Jun 2025 WORK EXPERIENCE Abhay Chauhan Data Scientist AI ML Engineer B...
+Suggestions: None
+----------------------------------------
+Issue #12
+Rule: MORFOLOGIK_RULE_EN_US
+Message: Possible spelling mistake found.
+Sentence: ...lient: NBFC   |   Stack: Tesseract OCR, spaCy, LangChain, OpenAI GPT-4, FAISS, FastAP...
+Suggestions: space, spicy, Stacy, SPAC, spacey, spay, SPACs
+----------------------------------------
+Issue #13
+Rule: MORFOLOGIK_RULE_EN_US
+Message: Possible spelling mistake found.
+Sentence: ...NBFC   |   Stack: Tesseract OCR, spaCy, LangChain, OpenAI GPT-4, FAISS, FastAPI, AWS Lamb...
+Suggestions: Lang Chain
+----------------------------------------
+Issue #14
+Rule: MORFOLOGIK_RULE_EN_US
+Message: Possible spelling mistake found.
+Sentence: ...ct OCR, spaCy, LangChain, OpenAI GPT-4, FAISS, FastAPI, AWS Lambda, S3, Docker, GitHu...
+Suggestions: FAILS, FAIRS, FA ISS, FAI SS
+----------------------------------------
+Issue #15
+Rule: MORFOLOGIK_RULE_EN_US
+Message: Possible spelling mistake found.
+Sentence: ... spaCy, LangChain, OpenAI GPT-4, FAISS, FastAPI, AWS Lambda, S3, Docker, GitHub Actions...
+Suggestions: Fast API
+----------------------------------------
+Issue #16
+Rule: EN_SPLIT_WORDS_HYPHEN
+Message: This word seems to be formatted incorrectly. Consider fixing the spacing or removing the hyphen completely.
+Sentence: ...tructured text using Tesseract OCR with regex- based layout parsing and spaCy NER for entity...
+Suggestions: regex-based, regex - based
+----------------------------------------
+Issue #17
+Rule: MORFOLOGIK_RULE_EN_US
+Message: Possible spelling mistake found.
+Sentence: ...CR with regex- based layout parsing and spaCy NER for entity extraction (Name, PAN, I...
+Suggestions: space, spicy, Stacy, SPAC, spacey, spay, SPACs
+----------------------------------------
+Issue #18
+Rule: MORFOLOGIK_RULE_EN_US
+Message: Possible spelling mistake found.
+Sentence: ...etrieval layer with OpenAI embeddings + FAISS,Pinecone, enabling fast vector similari...
+Suggestions: FAILS, FAIRS, FA ISS, FAI SS
+----------------------------------------
+Issue #19
+Rule: COMMA_PARENTHESIS_WHITESPACE
+Message: Put a space after the comma.
+Sentence: ...val layer with OpenAI embeddings + FAISS,Pinecone, enabling fast vector similarity search...
+Suggestions: , Pinecone
+----------------------------------------
+Issue #20
+Rule: MORFOLOGIK_RULE_EN_US
+Message: Possible spelling mistake found.
+Sentence: ...adata-based semantic filtering. Built a LangChain-powered RAG pipeline integrated with GPT-4 and ...
+Suggestions: Lang Chain-powered
+----------------------------------------
+Issue #21
+Rule: MORFOLOGIK_RULE_EN_US
+Message: Possible spelling mistake found.
+Sentence: ...e integrated with GPT-4 and exposed via FastAPI, enabling scalable and stateless semant...
+Suggestions: Fast API
+----------------------------------------
+Issue #22
+Rule: DASH_RULE
+Message: If you want to indicate numerical ranges or time ranges, consider using an en dash.
+Sentence: ... low-latency execution. English Jun 2018 - May 2019 Dec 2016 - Jun 2018 Integrated ...
+Suggestions: –
+----------------------------------------
+Issue #23
+Rule: DASH_RULE
+Message: If you want to indicate numerical ranges or time ranges, consider using an en dash.
+Sentence: ...on. English Jun 2018 - May 2019 Dec 2016 - Jun 2018 Integrated observability with C...
+Suggestions: –
+----------------------------------------
+Issue #24
+Rule: MORFOLOGIK_RULE_EN_US
+Message: Possible spelling mistake found.
+Sentence: ...  Stack: Python, Scikit-learn, XGBoost, FastAPI, MLflow, Docker, AWS Lambda, S3, GitHub...
+Suggestions: Fast API
+----------------------------------------
+Issue #25
+Rule: MORFOLOGIK_RULE_EN_US
+Message: Possible spelling mistake found.
+Sentence: ...Python, Scikit-learn, XGBoost, FastAPI, MLflow, Docker, AWS Lambda, S3, GitHub Actions...
+Suggestions: ML flow
+----------------------------------------
+Issue #26
+Rule: MORFOLOGIK_RULE_EN_US
+Message: Possible spelling mistake found.
+Sentence: ...butions, and key business metrics using MLflow + CloudWatch, enabling proactive detect...
+Suggestions: ML flow
+----------------------------------------
+Issue #27
+Rule: MORFOLOGIK_RULE_EN_US
+Message: Possible spelling mistake found.
+Sentence: ...rence, and parallelization; exposed via FastAPI for real-time predictions. Containerize...
+Suggestions: Fast API
+----------------------------------------
+Issue #28
+Rule: COMMA_PARENTHESIS_WHITESPACE
+Message: Don’t put a space before the full stop.
+Sentence: ...uses using   Hadoop and Spark ecosystems . Automated data workflows and job schedu...
+Suggestions: .
+----------------------------------------
+Issue #29
+Rule: COMMA_PARENTHESIS_WHITESPACE
+Message: Put a space after the comma, but not before the comma.
+Sentence: ... job scheduling through   Apache Airflow , reducing manual intervention by   40% ....
+Suggestions: ,
+----------------------------------------
+Issue #30
+Rule: COMMA_PARENTHESIS_WHITESPACE
+Message: Don’t put a space before the full stop.
+Sentence: ... , reducing manual intervention by   40% . Developed APIs and microservices to sup...
+Suggestions: .
+----------------------------------------
+Issue #31
+Rule: UPPERCASE_SENTENCE_START
+Message: This sentence does not start with an uppercase letter.
+Sentence: ...lytics. Implemented   CI/CD pipelines   to streamline deployment and increase oper...
+Suggestions: To
+----------------------------------------
+Issue #32
+Rule: MORFOLOGIK_RULE_EN_US
+Message: Possible spelling mistake found.
+Sentence: ...nal agility. Technical Support Engineer Intelenet Global Services Analyzed issues to iden...
+Suggestions: Internet
+----------------------------------------
+Issue #33
+Rule: MORFOLOGIK_RULE_EN_US
+Message: Possible spelling mistake found.
+Sentence: ...omer conversion by 20%. Stack : Python, LangChain, OpenAI, Elasticsearch or Qdrant, FastA...
+Suggestions: Lang Chain
+----------------------------------------
+Issue #34
+Rule: MORFOLOGIK_RULE_EN_US
+Message: Possible spelling mistake found.
+Sentence: ...on, LangChain, OpenAI, Elasticsearch or Qdrant, FastAPI
+Suggestions: Draft, Grant, Drank, Quadrant, Tyrant, Brant, Quran, Errant, Durant, Rant, Hydrant, Odorant, Quant, Arrant, Drat, Qurans, Jurant, Vorant
+----------------------------------------
+Issue #35
+Rule: MORFOLOGIK_RULE_EN_US
+Message: Possible spelling mistake found.
+Sentence: ...Chain, OpenAI, Elasticsearch or Qdrant, FastAPI
+Suggestions: Fast API
+----------------------------------------
