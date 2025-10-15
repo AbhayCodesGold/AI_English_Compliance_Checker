@@ -1,6 +1,6 @@
 # AI English Compliance Checker
 
-A FastAPI-based web application that analyzes English documents for grammar, style, and compliance issues, and can automatically rewrite text for clarity. Powered by spaCy, LanguageTool, and configurable rule sets.
+A FastAPI-based web application that analyzes English documents for grammar, style, and compliance issues, and can automatically rewrite text for clarity and download the rewritten files. Powered by spaCy, LanguageTool, and configurable rule sets.
 
 ---
 
@@ -151,3 +151,4 @@ pytest
 ---
 
 *For questions or contributions, please open an issue or pull request!*
+
